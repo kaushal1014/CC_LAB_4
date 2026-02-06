@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Spam Detection ML App</title>
+</head>
+<body>
+
+    <div class="container">
+        <h1>PES2UG23CS265</h1>
+        <h2>Spam Detection using ML</h2>
+
+        <form method="POST">
+            <input type="text" name="message" placeholder="Enter message" required>
+            <button type="submit">Predict</button>
+        </form>
+
+        {% if result %}
+            <h3>Prediction: {{ result }}</h3>
+        {% endif %}
+    </div>
+
+</body>
+</html>
+
